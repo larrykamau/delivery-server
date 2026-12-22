@@ -5,7 +5,7 @@ argon2-cffi==19.2.0  # https://github.com/hynek/argon2_cffi
 redis==3.4.1 # https://github.com/andymccurdy/redis-py
 maxminddb==1.5.2
 maxminddb-geolite2==2018.703
-docutils==0.15.2
+docutils==0.23.1
 draftjs-sanitizer==1.0.0
 
 # Django
